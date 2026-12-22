@@ -36,4 +36,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sourav55588888888-pixel/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/sourav55588888888-pixel/LeetCode/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
